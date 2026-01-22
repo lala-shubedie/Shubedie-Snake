@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'JetBrains Mono', monospace;
+    background: radial-gradient(circle at center, #01040a, #050807);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #00ffae;
+    overflow: hidden;
+}
+
+.game-wrapper {
+    text-align: center;
+}
+
+h1 {
+    font-size: 3em;
+    color: #00ffae;
+    text-shadow: 0 0 10px #00ffae, 0 0 20px #00ffae, 0 0 30px #00ffae;
+    margin-bottom: 5px;
+}
+
+.instructions {
+    margin-bottom: 15px;
+    opacity: 0.7;
+}
+
+canvas {
+    background: #050807;
+    border: 2px solid #00ffae;
+    box-shadow: 0 0 20px #00ffae, 0 0 40px #00ffae33 inset;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+}
+
+.score-board {
+    margin-top: 15px;
+    font-size: 1.2em;
+    text-shadow: 0 0 5px #00ffae, 0 0 10px #00ffae;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 25px;
+    font-family: inherit;
+    font-size: 1em;
+    color: #050807;
+    background: linear-gradient(45deg, #00ffae, #00d18c);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s all;
+    box-shadow: 0 0 10px #00ffae, 0 0 20px #00ffae55;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00ffae, 0 0 40px #00ffaeaa;
+}
